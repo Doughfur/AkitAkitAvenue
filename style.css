@@ -1,0 +1,16 @@
+  
+  .topbar-right{
+        text-align: right;
+    }
+    
+    .welcome {
+        font-family: Arial;
+        font-size: 50px;
+        text-align: center;
+        background-image: url('Wallpaper.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 20px;
+        color: white;
+    }
